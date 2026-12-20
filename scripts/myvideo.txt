@@ -1,0 +1,18 @@
+VOICE: en-US-GuyNeural
+MUSIC:
+
+---
+IMAGE: Planet Earth floating in space, beautiful stars
+Have you ever wondered what would happen if the Earth suddenly stopped spinning?
+
+---
+IMAGE: Enormous ocean waves approaching a coastal city
+The oceans would continue moving, creating enormous waves across the planet.
+
+---
+IMAGE: Earth divided between sunlight and darkness
+Even the cycle of day and night would completely change.
+
+---
+IMAGE: A mysterious galaxy filled with colorful stars
+Our universe is full of incredible mysteries waiting to be discovered.
